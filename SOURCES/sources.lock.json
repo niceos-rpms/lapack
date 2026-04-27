@@ -1,0 +1,90 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 4,
+    "total": 5
+  },
+  "items": [
+    {
+      "dst_name": "v3.12.0.tar.gz",
+      "gost12": "e08742c57b84a1a127700701fc6902a652ab96fd381e08165305bb6d55fc37ab",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "v3.12.0.tar.gz",
+      "remote_url": "https://github.com/Reference-LAPACK/lapack/archive/v3.12.0.tar.gz",
+      "sha256": "eac9570f8e0ad6f30ce4b963f4f033f0f643e7c3912fc9ee6cd99120675ad48b",
+      "size": 7933607,
+      "token": "https://github.com/Reference-LAPACK/lapack/archive/v3.12.0.tar.gz",
+      "wanted": "v3.12.0.tar.gz"
+    },
+    {
+      "dst_name": "manpages.tgz",
+      "gost12": "299e6695ca3a3d6b10e1244dac22485572a96c136f9cebdab4da8152cf852fbf",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "manpages.tgz",
+      "remote_url": "http://www.netlib.org/lapack/manpages.tgz",
+      "sha256": "f5991ee1ab5402ba6fa70bed7a292ea3e4507a0cc78f575d9eff72d561597cb8",
+      "size": 4700814,
+      "token": "http://www.netlib.org/lapack/manpages.tgz",
+      "wanted": "manpages.tgz"
+    },
+    {
+      "dst_name": "lapackqref.ps",
+      "gost12": "080b0d43c1fde480c171de041c10df340507bb05e4abc27ddcd3c346061e43a6",
+      "index": 2,
+      "kind": "Source",
+      "pool_path": "lapackqref.ps",
+      "remote_url": "http://www.netlib.org/lapack/lapackqref.ps",
+      "sha256": "fafadde0c1804cc0ab6d9435d41239745d8e265299773ede827c82596bbcef4b",
+      "size": 72345,
+      "token": "http://www.netlib.org/lapack/lapackqref.ps",
+      "wanted": "lapackqref.ps"
+    },
+    {
+      "dst_name": "blasqr.ps",
+      "gost12": "1dcb9e901af559388410615ea32d1efee9a139be207228ed0ac6f5fd58f7fc7f",
+      "index": 3,
+      "kind": "Source",
+      "pool_path": "blasqr.ps",
+      "remote_url": "http://www.netlib.org/blas/blasqr.ps",
+      "sha256": "4fdeb1e649b0dc244ae1331efdc7a2b32a3f0011205d05e64129c304638fba8c",
+      "size": 235163,
+      "token": "http://www.netlib.org/blas/blasqr.ps",
+      "wanted": "blasqr.ps"
+    },
+    {
+      "dst_name": "lapack-3.12.0-fix-dmd-issues.patch",
+      "gost12": "42c6efe7d6e0eef85df2e84f6dfb0134383828bd3584d28cea41a576780ced06",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "lapack-3.12.0-fix-dmd-issues.patch",
+      "remote_url": null,
+      "sha256": "f191fd0bc439a2a479d743be830168dd1363034921ec740058aa7b31ee8b33e1",
+      "size": 8182,
+      "token": "lapack-3.12.0-fix-dmd-issues.patch",
+      "wanted": "lapack-3.12.0-fix-dmd-issues.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "lapack",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.12.0-1",
+    "name": "lapack",
+    "release": "1",
+    "version": "3.12.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "lapack.spec",
+    "gost12": "79a5a894987877e65e14d8dbbb2e279fce2fb6a40a1e13d6df2c9c7d6ab8adf3",
+    "preprocessed_sha256": "85e60cb74ffa5f916acd3b5f566664e4ee39667e02dcfb218f9d79f3dfba9129",
+    "sha256": "8a27a825043298964393b7d82e68b60ecc3520b341dd9903b0579e9cbde627c8"
+  }
+}

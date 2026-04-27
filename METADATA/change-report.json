@@ -1,0 +1,67 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "lapack",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "3.12.0-1",
+        "old": "3.12.0-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "lapack",
+        "old": "lapack"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "3.12.0",
+        "old": "3.12.0"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 5,
+      "old_total": 5,
+      "removed": [],
+      "unchanged": [
+        "blasqr.ps",
+        "lapack-3.12.0-fix-dmd-issues.patch",
+        "lapackqref.ps",
+        "manpages.tgz",
+        "v3.12.0.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "8a27a825043298964393b7d82e68b60ecc3520b341dd9903b0579e9cbde627c8",
+      "exists_in_core": true,
+      "new_sha256": "8a27a825043298964393b7d82e68b60ecc3520b341dd9903b0579e9cbde627c8",
+      "old_lock_sha256": "8a27a825043298964393b7d82e68b60ecc3520b341dd9903b0579e9cbde627c8"
+    },
+    "spec_file": "lapack.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "lapack",
+  "run_id": "20260427T175349Z"
+}

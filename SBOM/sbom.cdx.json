@@ -1,0 +1,230 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.netlib.org/lapack/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause-Open-MPI"
+          }
+        }
+      ],
+      "name": "lapack",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "lapack"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.12.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "8a27a825043298964393b7d82e68b60ecc3520b341dd9903b0579e9cbde627c8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "a9d8b5c161648eed00e869ce2cccbf502db1e7ca3a2c1cbbf5cd0aaf473cfe05"
+        }
+      ],
+      "purl": "pkg:rpm/lapack@3.12.0-1",
+      "type": "library",
+      "version": "3.12.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "eac9570f8e0ad6f30ce4b963f4f033f0f643e7c3912fc9ee6cd99120675ad48b"
+        }
+      ],
+      "name": "v3.12.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/Reference-LAPACK/lapack/archive/v3.12.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "v3.12.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f5991ee1ab5402ba6fa70bed7a292ea3e4507a0cc78f575d9eff72d561597cb8"
+        }
+      ],
+      "name": "manpages.tgz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://www.netlib.org/lapack/manpages.tgz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "manpages.tgz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fafadde0c1804cc0ab6d9435d41239745d8e265299773ede827c82596bbcef4b"
+        }
+      ],
+      "name": "lapackqref.ps",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://www.netlib.org/lapack/lapackqref.ps"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "lapackqref.ps"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4fdeb1e649b0dc244ae1331efdc7a2b32a3f0011205d05e64129c304638fba8c"
+        }
+      ],
+      "name": "blasqr.ps",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "3"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://www.netlib.org/blas/blasqr.ps"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "blasqr.ps"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f191fd0bc439a2a479d743be830168dd1363034921ec740058aa7b31ee8b33e1"
+        }
+      ],
+      "name": "lapack-3.12.0-fix-dmd-issues.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "lapack-3.12.0-fix-dmd-issues.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "lapack-3.12.0-fix-dmd-issues.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.netlib.org/lapack/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause-Open-MPI"
+          }
+        }
+      ],
+      "name": "lapack",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "lapack"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.12.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "8a27a825043298964393b7d82e68b60ecc3520b341dd9903b0579e9cbde627c8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "a9d8b5c161648eed00e869ce2cccbf502db1e7ca3a2c1cbbf5cd0aaf473cfe05"
+        }
+      ],
+      "purl": "pkg:rpm/lapack@3.12.0-1",
+      "type": "library",
+      "version": "3.12.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
